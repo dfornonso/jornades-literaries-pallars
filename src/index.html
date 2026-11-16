@@ -1,41 +1,132 @@
 <!doctype html>
 
-<html>
+<html lang="ca">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
+
     <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
-    <!-- do not remove this line! -->
-    <title>UOC Boilerplate</title>
+
+    <title>
+      Jornades d'Escriptura i Concurs Literari de l'Alt Pirineu
+    </title>
   </head>
+
   <body>
-    <div class="uoc-container">
-      <picture>
-        <source
-          srcset="./assets/images/logo.png?as=webp&width=350"
-          type="image/webp"
-        />
-        <img
-          src="./assets/images/logo.png?width=350"
-          alt="Universitat Oberta de Catalunya"
-          class="uoc-logo"
-        />
-      </picture>
-      <h1 class="uoc-title">Hello, UOC!</h1>
-      <p>
-        This is a starter template for the Advanced HTML and CSS Tools courses
-        from the Master's Program in Multimedia Applications and the Master's
-        Program in Web App and Website Development at the Universitat Oberta de
-        Catalunya.
-      </p>
-      <p>
-        <button class="btn btn-primary">
-          Prova Bootstrap
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          Jornades Literàries
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbar"
+          aria-controls="navbar"
+          aria-expanded="false"
+          aria-label="Mostrar navegació"
+        >
+          <span class="navbar-toggler-icon"></span>
         </button>
-      </p>
-    </div>
+
+        <div
+          id="navbar"
+          class="collapse navbar-collapse"
+        >
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">
+                Portada
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="ponents.html">
+                Ponents
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="article.html">
+                Article
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="inscripcio.html">
+                Inscripció
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="poster">
+      <section class="poster__hero">
+        <p class="poster__tag">
+          ALT PIRINEU · 2027
+        </p>
+
+        <h1 class="poster__title">
+          Jornades d'Escriptura i Concurs Literari de l'Alt Pirineu
+        </h1>
+
+        <p class="poster__subtitle">
+          Tres dies dedicats a la literatura, la creativitat i les noves veus
+          del territori.
+        </p>
+
+        <blockquote class="poster__quote">
+          "Escriure és donar veu a les històries del territori."
+        </blockquote>
+      </section>
+
+      <section class="poster__event">
+        <h2>12, 13 i 14 de juny de 2027</h2>
+
+        <p>Centre Cultural Les Monges</p>
+
+        <p>La Seu d'Urgell</p>
+      </section>
+
+      <section class="poster__image">
+        <img
+          src="./assets/images/pirineu.png"
+          alt="Paisatge de l'Alt Pirineu"
+          class="poster__img"
+        >
+      </section>
+
+      <section class="poster__activities">
+        <h2>Programa</h2>
+
+        <ul>
+          <li>Ponències d'autors convidats</li>
+          <li>Tallers d'escriptura creativa</li>
+          <li>Presentació de llibres</li>
+          <li>Concurs de relats breus</li>
+          <li>Taules rodones</li>
+        </ul>
+      </section>
+
+      <section class="poster__cta">
+        <a
+          href="inscripcio.html"
+          class="btn btn-primary btn-lg"
+        >
+          Inscripció oberta
+        </a>
+      </section>
+    </main>
+
     <include src="./views/footer.html"></include>
-    <script type="module" src="./assets/scripts/main.js"></script>
-    <!-- do not remove this line! -->
+
+    <script
+      type="module"
+      src="./assets/scripts/main.js"
+    ></script>
   </body>
 </html>
