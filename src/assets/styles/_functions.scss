@@ -1,0 +1,7 @@
+@function rem($pixels) {
+  @return calc($pixels / 16) * 1rem;
+}
+
+@function rem($pixels) {
+  @return calc($pixels / 16) * 1rem;
+}

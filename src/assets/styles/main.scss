@@ -3,6 +3,9 @@
  * Do not include SCSS code in this file.
  */
 
+@use "variables";
+@use "functions";
+
 /**
  * Import dependencies
  */
@@ -14,6 +17,9 @@
  */
 
 @use "layouts/home";
+@use "layouts/speakers";
+@use "layouts/article";
+@use "layouts/contact";
 
 /**
  * Do NOT include anything else in this file!
