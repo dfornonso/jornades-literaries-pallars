@@ -12,7 +12,6 @@ body {
 
 .poster {
   padding: 2rem;
-
   display: flex;
   flex-direction: column;
   gap: 2rem;
@@ -21,7 +20,7 @@ body {
 .poster section {
   padding: 2rem;
   border-radius: 1rem;
-  background-color: #fff;
+  background-color: #ffffff;
 }
 
 .poster__tag {
@@ -32,7 +31,6 @@ body {
 
 .poster__title {
   margin: 1rem 0;
-
   font-size: 2.5rem;
   line-height: 1.1;
 }
@@ -44,9 +42,7 @@ body {
 .poster__quote {
   margin-top: 1.5rem;
   padding-left: 1rem;
-
   border-left: 4px solid #2f5d50;
-
   font-style: italic;
 }
 
@@ -57,10 +53,8 @@ body {
 
 .poster__img {
   display: block;
-
   width: 100%;
   min-height: 350px;
-
   object-fit: cover;
 }
 
@@ -77,10 +71,8 @@ body {
 @supports (display: grid) {
   .poster {
     display: grid;
-
     grid-template-columns: 2fr 1fr;
     grid-template-rows: auto auto auto;
-
     gap: 2rem;
   }
 
@@ -110,7 +102,7 @@ body {
   }
 }
 
-@media (max-width: 767px) {
+@media (width <= 767px) {
   .poster {
     display: flex;
     flex-direction: column;
