@@ -1,0 +1,17 @@
+.speakers {
+  padding: 2rem;
+}
+
+.speakers__header {
+  margin-bottom: 2rem;
+}
+
+.speakers__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.speaker-card {
+  flex: 1 1 300px;
+}
