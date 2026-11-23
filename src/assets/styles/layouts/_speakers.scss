@@ -14,4 +14,13 @@
 
 .speaker-card {
   flex: 1 1 300px;
+  container-type: inline-size;
+}
+
+@container (min-width: 350px) {
+  .speaker-card .card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
 }

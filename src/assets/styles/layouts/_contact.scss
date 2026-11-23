@@ -10,8 +10,16 @@
 
 .contact__form {
   margin-bottom: 3rem;
+  container-type: inline-size;
 }
 
 .contact__faq {
   margin-top: 3rem;
+}
+
+@container (min-width: 600px) {
+  .contact__form form {
+    display: grid;
+    gap: 1rem;
+  }
 }

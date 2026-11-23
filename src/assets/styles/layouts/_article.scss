@@ -30,14 +30,18 @@
   margin-bottom: 2rem;
 }
 
-/* Requisit PAC: :has() */
-
 .article__content:has(img) {
   padding: 2rem;
+  container-type: inline-size;
 }
-
-/* Requisit PAC: :is() */
 
 .article__content :is(h2, h3) {
   color: #2f5d50;
+}
+
+@container (min-width: 700px) {
+  .article__image {
+    max-height: 500px;
+    object-fit: cover;
+  }
 }

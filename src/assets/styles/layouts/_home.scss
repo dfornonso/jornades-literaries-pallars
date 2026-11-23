@@ -58,6 +58,10 @@ body {
   object-fit: cover;
 }
 
+.poster__activities {
+  container-type: inline-size;
+}
+
 .poster__activities ul {
   padding-left: 1.5rem;
 }
@@ -114,5 +118,11 @@ body {
 
   .poster__img {
     min-height: 250px;
+  }
+}
+
+@container (min-width: 300px) {
+  .poster__activities ul {
+    columns: 2;
   }
 }
