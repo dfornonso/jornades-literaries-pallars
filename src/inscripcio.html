@@ -13,23 +13,30 @@
   </head>
 
   <body>
-
     <include src="./views/navbar.html"></include>
 
     <main class="contact">
-
       <section class="contact__header">
         <h1>Inscripció a les Jornades</h1>
 
         <p>
-          Omple el formulari per participar a les Jornades d'Escriptura i Concurs
-          Literari de l'Alt Pirineu.
+          Omple el formulari per participar a les Jornades d'Escriptura i
+          Concurs Literari de l'Alt Pirineu.
         </p>
       </section>
 
       <section class="contact__form">
+        <form
+          name="inscripcio"
+          method="POST"
+          data-netlify="true"
+        >
+          <input
+            type="hidden"
+            name="form-name"
+            value="inscripcio"
+          >
 
-        <form>
           <div class="mb-3">
             <label
               for="nom"
@@ -40,6 +47,7 @@
 
             <input
               id="nom"
+              name="nom"
               type="text"
               class="form-control"
             >
@@ -55,6 +63,7 @@
 
             <input
               id="email"
+              name="email"
               type="email"
               class="form-control"
             >
@@ -70,6 +79,7 @@
 
             <input
               id="telefon"
+              name="telefon"
               type="tel"
               class="form-control"
             >
@@ -85,6 +95,7 @@
 
             <select
               id="modalitat"
+              name="modalitat"
               class="form-select"
             >
               <option>Jornades</option>
@@ -103,6 +114,7 @@
 
             <select
               id="taller"
+              name="taller"
               class="form-select"
             >
               <option>Narrativa</option>
@@ -122,6 +134,7 @@
 
             <textarea
               id="comentaris"
+              name="comentaris"
               rows="5"
               class="form-control"
             ></textarea>
@@ -133,20 +146,16 @@
           >
             Enviar inscripció
           </button>
-
         </form>
-
       </section>
 
       <section class="contact__faq">
-
         <h2>Preguntes freqüents</h2>
 
         <div
           class="accordion"
           id="faqAccordion"
         >
-
           <div class="accordion-item">
             <h2 class="accordion-header">
               <button
@@ -234,11 +243,8 @@
               </div>
             </div>
           </div>
-
         </div>
-
       </section>
-
     </main>
 
     <include src="./views/footer.html"></include>
@@ -247,6 +253,5 @@
       type="module"
       src="./assets/scripts/main.js"
     ></script>
-
   </body>
 </html>
