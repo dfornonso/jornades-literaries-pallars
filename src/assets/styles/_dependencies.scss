@@ -4,7 +4,9 @@
  */
 
 @import "variables";
-@import "bootstrap/scss/bootstrap";
 
+@import "../../../node_modules/@fortawesome/fontawesome-free/css/all.css";
+
+@import "bootstrap/scss/bootstrap";
 // @import "some-node-module";
 // @import "@some-company/some-node-module";
