@@ -1,20 +1,27 @@
 .speakers {
+  max-width: 1200px;
+  margin: 0 auto;
   padding: 2rem;
-}
 
-.speakers__header {
-  margin-bottom: 2rem;
-}
+  &__header {
+    margin-bottom: 2rem;
+  }
 
-.speakers__grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2rem;
+  &__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
 }
 
 .speaker-card {
   flex: 1 1 300px;
   container-type: inline-size;
+
+  &:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s;
+  }
 }
 
 @container (min-width: 350px) {

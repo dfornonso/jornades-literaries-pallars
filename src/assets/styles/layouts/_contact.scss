@@ -1,20 +1,20 @@
 .contact {
-  max-width: 900px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 2rem;
-}
 
-.contact__header {
-  margin-bottom: 2rem;
-}
+  &__header {
+    margin-bottom: 2rem;
+  }
 
-.contact__form {
-  margin-bottom: 3rem;
-  container-type: inline-size;
-}
+  &__form {
+    margin-bottom: 3rem;
+    container-type: inline-size;
+  }
 
-.contact__faq {
-  margin-top: 3rem;
+  &__faq {
+    margin-top: 3rem;
+  }
 }
 
 @container (min-width: 600px) {
