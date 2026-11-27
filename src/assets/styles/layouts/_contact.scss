@@ -2,12 +2,10 @@
   max-width: 1200px;
   margin: 0 auto;
   padding: 2rem;
-
-  background-color: hwb(120 95% 3%);
+  background-color: hwb(120deg 95% 3%);
 
   &__header {
     margin-bottom: 2rem;
-
     padding-block: 5svh;
 
     h1 {
