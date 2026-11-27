@@ -3,8 +3,16 @@
   margin: 0 auto;
   padding: 2rem;
 
+  background-color: hwb(120 95% 3%);
+
   &__header {
     margin-bottom: 2rem;
+
+    padding-block: 5svh;
+
+    h1 {
+      font-size: clamp(2rem, 6cqw, 3rem);
+    }
   }
 
   &__form {
