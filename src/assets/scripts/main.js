@@ -4,6 +4,8 @@
  */
 import * as bootstrap from 'bootstrap';
 
+import AOS from "aos";
+import "aos/dist/aos.css";
 // import 'some-node-module';
 // import SomeModule from 'some-node-module';
 
@@ -15,9 +17,6 @@ import * as bootstrap from 'bootstrap';
   const university = "UOC";
   console.log(`Hello, ${university}!`);
 })();
-
-import AOS from "aos";
-import "aos/dist/aos.css";
 
 AOS.init({
   duration: 800,
